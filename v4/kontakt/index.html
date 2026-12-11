@@ -19,8 +19,8 @@
     <script>(function(d){try{var q=location.search,n=performance.getEntriesByType("navigation")[0],r=document.referrer,los=/[?&]splash(=an)?(&|$)/.test(q),intern=!!r&&new URL(r).origin===location.origin&&!(n&&n.type==="reload");if(!los&&(/[?&](splash=aus|werkzeug)/.test(q)||navigator.webdriver||location.hash||intern||matchMedia("(prefers-reduced-motion: reduce)").matches))return;setTimeout(function(){d.classList.add("splash-weg")},7000);var a=["mauersegler","biber","tuerkenbund","stieleiche","schachbrettfalter"],w=q.match(/[?&]art=([a-z]+)/);d.dataset.splash=w&&a.indexOf(w[1])>-1?w[1]:a[Math.floor(Math.random()*a.length)];d.classList.add("splash")}catch(e){}})(document.documentElement)</script>
 
     <script type="module" crossorigin src="../assets/wellen-DYJNizVd.js"></script>
-    <script type="module" crossorigin src="../assets/main-BuzMhU-6.js"></script>
-    <link rel="stylesheet" crossorigin href="../assets/style-BPlvAx77.css">
+    <script type="module" crossorigin src="../assets/main-BEWQ5qgu.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/style-BewbTyFj.css">
   </head>
   <body>
     <div class="splash-vorhang" aria-hidden="true">
@@ -73,7 +73,7 @@
           </div>
         </div>
         <div data-im-gruen>
-          <form class="formular" data-formular novalidate data-staffel>
+          <form class="formular" data-formular novalidate data-staffel data-gemeinsam>
             <div class="feldzeile" data-auftritt>
               <div class="eingabe"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
               <div class="eingabe"><label for="mail">E-Mail</label><input id="mail" name="mail" type="email" autocomplete="email" required></div>
@@ -96,10 +96,12 @@
                 <label class="anliegen-pille"><input type="checkbox" name="anliegen" value="anderes"><span>Etwas anderes</span></label>
               </div>
             </fieldset>
-            <div class="eingabe" data-auftritt><label for="nachricht">Ihre Nachricht</label><textarea id="nachricht" name="nachricht" required aria-describedby="nachricht-hilfe"></textarea><p class="eingabe-hilfe" id="nachricht-hilfe">Wo liegt der Ort, wie gross ist er, was haben Sie vor?</p></div>
+            <div class="eingabe" data-auftritt><div class="eingabe-kopf"><label for="nachricht">Ihre Nachricht</label><p class="eingabe-hilfe" id="nachricht-hilfe">Wo liegt der Ort, wie gross ist er, was haben Sie vor?</p></div><textarea id="nachricht" name="nachricht" required aria-describedby="nachricht-hilfe"></textarea></div>
             <div class="topf" aria-hidden="true"><label for="webseite">Bitte leer lassen</label><input id="webseite" name="webseite" tabindex="-1" autocomplete="off"></div>
-            <p class="formular-hinweis" data-auftritt>Wir verwenden Ihre Angaben nur, um Ihre Anfrage zu beantworten. Mehr dazu in der <a href="../datenschutz/index.html">Datenschutzerklärung</a>.</p>
-            <p data-auftritt><button class="knopf" type="submit">Nachricht senden</button></p>
+            <div class="formular-senden" data-auftritt>
+              <button class="knopf" type="submit">Nachricht senden</button>
+              <p class="formular-hinweis">Wir verwenden Ihre Angaben nur, um Ihre Anfrage zu beantworten. Mehr dazu in der <a href="../datenschutz/index.html">Datenschutzerklärung</a>.</p>
+            </div>
           </form>
           <p class="formular-danke" data-danke tabindex="-1" hidden>Danke für Ihre Nachricht. Wir melden uns bei Ihnen.</p>
         </div>
